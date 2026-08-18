@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T22:48:00Z",
+  "_captured_run_id": "r_2a21a338ae7044bbb8b66810fc4499dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (10 lines)",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote work.dps_pre_socrecard (10 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

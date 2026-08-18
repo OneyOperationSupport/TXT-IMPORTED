@@ -1,0 +1,21 @@
+
+      CUSTNO       FULLNAME  AGE  GENDER  MONTHLYINCOME        COMCITY
+------------  -------------  ---  ------  -------------  -------------
+CUST00000001  MockCustomer1    1       1           5500  Sample City B
+CUST00000002  MockCustomer2    2       0           6000  Sample City C
+CUST00000003  MockCustomer3    3       1           6500  Sample City A
+CUST00000004  MockCustomer4    4       0           7000  Sample City B
+CUST00000005  MockCustomer5    5       1           7500  Sample City C
+
+... 5 more observations (showing 5 of 10)
+
+                                                  The MEANS Procedure
+
+ Variable              N             Mean          Minimum           Maximum
+ ---------------------------------------------------------------------------
+ AGE                  10        2.5000000        0.0000000         5.0000000
+ MONTHLYINCOME        10     7750.0000000     5500.0000000     10000.0000000
+ FMINCOME             10     4650.0000000     3300.0000000      6000.0000000
+ MONTHLYEXPENSE       10     2550.0000000     2100.0000000      3000.0000000
+ ---------------------------------------------------------------------------
+
