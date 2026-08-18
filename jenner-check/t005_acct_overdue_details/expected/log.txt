@@ -1,0 +1,15 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.ACCT_OVERDUE_DETAILS
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.ACCT_OVERDUE_DETAILS (10 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.ACCT_OVERDUE_DETAILS
+
+NOTE: PROC PRINT completed: 10 observations printed, 17 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

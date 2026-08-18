@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_dps_customer_info",
+  "source_file": "TXT IMPORTED.sas",
+  "source_blob_sha": "248cfe7bea071a4f55b0fa9deb430f04cf7c6bd9",
+  "source_commit": "c2b8fc2f4bb63372178e931dbdc2d02e40346e77",
+  "notes": "Final DATA step in the file (lines 244-265): reads the customer demographics/KYC extract (dps_customer_info) via the widest layout in the repo (80 columns: identity, address, employment, income, contact fields). INFILE swapped from the hardcoded production path to inline DATALINES; INFORMAT/INPUT list (all 80 fields) reproduced verbatim in original order/width, programmatically transcribed from the source to avoid manual transcription error given its width. All 10 sample rows are entirely fabricated placeholder values (MockCustomerN names, MOCKID... ID numbers, example.test emails, synthetic phone/income figures) - no real customer data of any kind appears anywhere in this bundle. Added PROC MEANS on AGE/MONTHLYINCOME/FMINCOME/MONTHLYEXPENSE and a narrow PROC PRINT (6 of 80 columns) for readability."
+}

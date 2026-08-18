@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_dps_pre_socrecard",
+  "source_file": "TXT IMPORTED.sas",
+  "source_blob_sha": "248cfe7bea071a4f55b0fa9deb430f04cf7c6bd9",
+  "source_commit": "c2b8fc2f4bb63372178e931dbdc2d02e40346e77",
+  "notes": "Eighth DATA step in the file (lines 236-242): reads the pre-application credit-scorecard decision extract (dps_pre_socrecard) via a 10-column pipe-delimited INFORMAT/INPUT layout. INFILE swapped from the hardcoded production path to inline DATALINES with 10 fabricated sample rows (mock decision categories/scores); INFORMAT/INPUT list reproduced verbatim in original order, including the source's own SCORE $27. character informat. Added PROC FREQ on decisioncategory/process."
+}

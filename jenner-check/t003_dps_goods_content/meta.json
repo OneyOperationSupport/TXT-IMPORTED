@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dps_goods_content",
+  "source_file": "TXT IMPORTED.sas",
+  "source_blob_sha": "248cfe7bea071a4f55b0fa9deb430f04cf7c6bd9",
+  "source_commit": "c2b8fc2f4bb63372178e931dbdc2d02e40346e77",
+  "notes": "Seventh DATA step in the file (lines 228-234): reads the financed-goods/product catalog extract (dps_goods_content) via a 12-column pipe-delimited INFORMAT/INPUT layout. INFILE swapped from the hardcoded production path to inline DATALINES with 10 fabricated sample rows (mock brand/category/price data); INFORMAT/INPUT list reproduced verbatim in original order. Added PROC MEANS by category1st to exercise the numeric price/defPrice fields."
+}

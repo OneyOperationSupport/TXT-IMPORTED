@@ -1,0 +1,36 @@
+
+  Obs  ACCOUNTNUMBER  ACTION  ACTIONDATE  ACTIONLEVEL                       ACTIONNOTE  ACTIONRESULT  ACTIONTEAM  ACTIONTIME  ACTIONTYPE  ACTIONUSER  APPTEAM   APPUSER  CURRDELQTERM  EFFECTFLG  FEE  GENACTIONDATE  LETTERTYPE  SYSKEY       ID
+-----  -------------  ------  ----------  -----------  -------------------------------  ------------  ----------  ----------  ----------  ----------  -------  --------  ------------  ---------  ---  -------------  ----------  ------  -------
+    1  MOCKACCT01     CALL1   20260101              1  Sample outbound call note one    OK            TEAMA       0900                 1  AGENT01     APPT1    APPUSR1             30          1  0    20260105       LT01          1001  IDX0001
+    2  MOCKACCT02     CALL2   20260102              1  Sample outbound call note two    OK            TEAMA       0930                 1  AGENT02     APPT2    APPUSR2             45          1  0    20260106       LT02          1002  IDX0002
+    3  MOCKACCT03     SMS1    20260103              2  Sample SMS reminder note three   NA            TEAMB       1000                 2  AGENT03     APPT3    APPUSR3             10          0  0    20260107       LT03          1003  IDX0003
+    4  MOCKACCT04     CALL1   20260104              1  Sample outbound call note four   OK            TEAMB       1030                 1  AGENT04     APPT4    APPUSR4             60          1  0    20260108       LT01          1004  IDX0004
+    5  MOCKACCT05     LTR1    20260105              3  Sample letter sent note five     OK            TEAMC       1100                 3  AGENT05     APPT5    APPUSR5             15          1  0    20260109       LT04          1005  IDX0005
+    6  MOCKACCT06     CALL2   20260106              1  Sample outbound call note six    NA            TEAMC       1130                 1  AGENT06     APPT6    APPUSR6             20          0  0    20260110       LT02          1006  IDX0006
+    7  MOCKACCT07     SMS1    20260107              2  Sample SMS reminder note seven   OK            TEAMA       1200                 2  AGENT07     APPT7    APPUSR7              5          1  0    20260111       LT03          1007  IDX0007
+    8  MOCKACCT08     CALL1   20260108              1  Sample outbound call note eight  OK            TEAMA       1230                 1  AGENT08     APPT8    APPUSR8             90          1  0    20260112       LT01          1008  IDX0008
+    9  MOCKACCT09     LTR1    20260109              3  Sample letter sent note nine     NA            TEAMB       1300                 3  AGENT09     APPT9    APPUSR9             25          0  0    20260113       LT04          1009  IDX0009
+   10  MOCKACCT10     CALL2   20260110              1  Sample outbound call note ten    OK            TEAMB       1330                 1  AGENT10     APPT10   APPUSR10            35          1  0    20260114       LT02          1010  IDX0010
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+ACTION    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+CALL1             3     30.00            3        30.00
+CALL2             3     30.00            6        60.00
+LTR1              2     20.00            8        80.00
+SMS1              2     20.00           10       100.00
+
+                                        Cumulative    Cumulative
+ACTIONTEAM    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+TEAMA                 4     40.00            4        40.00
+TEAMB                 4     40.00            8        80.00
+TEAMC                 2     20.00           10       100.00
+
+                                          Cumulative    Cumulative
+ACTIONRESULT    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+NA                      3     30.00            3        30.00
+OK                      7     70.00           10       100.00

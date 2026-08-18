@@ -1,0 +1,29 @@
+
+  Obs         id  descisioncategory       descisiontext  process  reasoncode  score  scorecardid  scorecardindex   applycode         createtime
+-----  ---------  -----------------  ------------------  -------  ----------  -----  -----------  --------------  ----------  -----------------
+    1  SC0000001  APPROVE            Sample decision te  A        R001        685    SCRD         1               AP00000001  20260101090000000
+    2  SC0000002  APPROVE            Sample decision te  A        R001        712    SCRD         1               AP00000002  20260102090000000
+    3  SC0000003  REFER              Sample decision te  B        R014        598    SCRD         2               AP00000003  20260103090000000
+    4  SC0000004  DECLINE            Sample decision te  C        R022        455    SCRD         1               AP00000004  20260104090000000
+    5  SC0000005  APPROVE            Sample decision te  A        R001        733    SCRD         1               AP00000005  20260105090000000
+    6  SC0000006  APPROVE            Sample decision te  A        R001        701    SCRD         2               AP00000006  20260106090000000
+    7  SC0000007  REFER              Sample decision te  B        R014        612    SCRD         1               AP00000007  20260107090000000
+    8  SC0000008  DECLINE            Sample decision te  C        R022        402    SCRD         1               AP00000008  20260108090000000
+    9  SC0000009  APPROVE            Sample decision te  A        R001        689    SCRD         2               AP00000009  20260109090000000
+   10  SC0000010  APPROVE            Sample decision te  A        R001        745    SCRD         1               AP00000010  20260110090000000
+
+                                                   The FREQ Procedure
+
+                                               Cumulative    Cumulative
+descisioncategory    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+APPROVE                      6     60.00            6        60.00
+DECLINE                      2     20.00            8        80.00
+REFER                        2     20.00           10       100.00
+
+                                     Cumulative    Cumulative
+process    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+A                  6     60.00            6        60.00
+B                  2     20.00            8        80.00
+C                  2     20.00           10       100.00

@@ -1,0 +1,36 @@
+
+  Obs        id   applycode         brand  gatecode  category1st    category2nd     category3rd  firstpayment  isreturn      model  price  defPrice
+-----  --------  ----------  ------------  --------  -----------  -------------  --------------  ------------  --------  ---------  -----  --------
+    1  G0000001  AP00000001  SampleBrandA  GATE01    Electronics  Mobile Phones  Smartphones                1         0  ModelX100   2999      3199
+    2  G0000002  AP00000002  SampleBrandB  GATE02    Electronics  Laptops        Ultrabooks                 1         0  ModelY200   5999      6299
+    3  G0000003  AP00000003  SampleBrandC  GATE01    Appliances   Kitchen        Refrigerators              1         1  ModelZ300   3499      3699
+    4  G0000004  AP00000004  SampleBrandA  GATE03    Electronics  Mobile Phones  Feature Phones             0         0  ModelX101    899       949
+    5  G0000005  AP00000005  SampleBrandD  GATE02    Furniture    Living Room    Sofas                      1         0  ModelW400   4599      4799
+    6  G0000006  AP00000006  SampleBrandB  GATE01    Electronics  Laptops        Gaming                     1         0  ModelY201   8999      9299
+    7  G0000007  AP00000007  SampleBrandC  GATE03    Appliances   Kitchen        Microwaves                 0         0  ModelZ301    799       849
+    8  G0000008  AP00000008  SampleBrandA  GATE02    Electronics  Mobile Phones  Smartphones                1         1  ModelX102   3299      3499
+    9  G0000009  AP00000009  SampleBrandD  GATE01    Furniture    Bedroom        Mattresses                 1         0  ModelW401   2199      2399
+   10  G0000010  AP00000010  SampleBrandB  GATE03    Electronics  Laptops        Ultrabooks                 1         0  ModelY202   6499      6799
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : price
+
+                                 N
+        category1st            Obs              N           Mean        Minimum        Maximum            Sum
+        -----------------------------------------------------------------------------------------------------
+        Appliances               2              2   2149.0000000    799.0000000   3499.0000000   4298.0000000
+        Electronics              6              6   4782.3333333    899.0000000   8999.0000000  28694.0000000
+        Furniture                2              2   3399.0000000   2199.0000000   4599.0000000   6798.0000000
+        -----------------------------------------------------------------------------------------------------
+
+                                              Analysis Variable : defPrice
+
+                                 N
+        category1st            Obs              N           Mean        Minimum        Maximum            Sum
+        -----------------------------------------------------------------------------------------------------
+        Appliances               2              2   2274.0000000    849.0000000   3699.0000000   4548.0000000
+        Electronics              6              6   5007.3333333    949.0000000   9299.0000000  30044.0000000
+        Furniture                2              2   3599.0000000   2399.0000000   4799.0000000   7198.0000000
+        -----------------------------------------------------------------------------------------------------
+

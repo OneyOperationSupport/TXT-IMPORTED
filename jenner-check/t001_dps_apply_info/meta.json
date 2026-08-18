@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dps_apply_info",
+  "source_file": "TXT IMPORTED.sas",
+  "source_blob_sha": "248cfe7bea071a4f55b0fa9deb430f04cf7c6bd9",
+  "source_commit": "c2b8fc2f4bb63372178e931dbdc2d02e40346e77",
+  "notes": "First DATA step in the file (lines 1-18): reads the loan-application extract (dps_apply_info) via a 58-column pipe-delimited INFORMAT/INPUT layout. INFILE swapped from the hardcoded production path to inline DATALINES with 8 fabricated sample rows matching the original column widths/types; INFORMAT/INPUT list reproduced verbatim in original order."
+}
